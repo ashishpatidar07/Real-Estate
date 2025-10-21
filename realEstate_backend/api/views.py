@@ -22,7 +22,7 @@ def contact_create(request):
     return Response(serializer.errors, status=400)
 
 
-# Health check
+# Backend check
 @api_view(['GET'])
 def hello_world(request):
     return Response({"message": "Welcome to the RealEstate Django Backend!"})
